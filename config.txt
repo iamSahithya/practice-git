@@ -1,1 +1,2 @@
 Application configuration
+New production monitoring configuration
